@@ -8409,5 +8409,25 @@
     "code": "https://github.com/TaoyongCui/TAIP-codes",
     "bibtex": "@article{cui2025online, title={Online test-time adaptation for better generalization of interatomic potentials to out-of-distribution data}, author={Cui, Taoyong and Tang, Chenyu and Zhou, Dongzhan and Li, Yuqiang and Gong, Xingao and Ouyang, Wanli and Su, Mao and Zhang, Shufei}, journal={Nature Communications}, volume={16}, number={1}, pages={1891}, year={2025}, publisher={Nature Publishing Group} }",
     "presentation": ""
+
+  },
+  {
+    "slug": "scalar",
+    "full": "SCALAR",
+    "title": "Controlling Temporal Pseudo-Label Marginals for Stable Online Test-Time Adaptation",
+    "authors": "Rani Amar, Ofir Lindenbaum",
+    "venue": "NeurIPS 2026",
+    "task": "Classification",
+    "task_fine": "Image Classification",
+    "tags": [
+      "Image",
+      "Continual",
+      "Label-Shift"
+    ],
+    "url": "https://arxiv.org/abs/2611.12242",
+    "pdf": "https://arxiv.org/pdf/2611.12242",
+    "code": "https://github.com/r-isr/SCALAR",
+    "bibtex": "@inproceedings{amar2026scalar,\n title={Controlling Temporal Pseudo-Label Marginals for Stable Online Test-Time Adaptation},\n author={Amar, Rani and Lindenbaum, Ofir},\n booktitle={Advances in Neural Information Processing Systems (NeurIPS)},\n year={2026}\n}",
+    "presentation": ""
   }
 ]
